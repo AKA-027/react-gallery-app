@@ -1,7 +1,7 @@
 
 const Button = ({setUserData,index,setIndex}) => {
   return (
-   <div className='flex gap-4 justify-center'>
+   <div className='flex gap-4 justify-center py-8 mt-auto'>
             <button 
             style={{opacity: index == 1? 0.6 : 1}}
             className='bg-amber-400 text-black px-6 py-2 rounded'

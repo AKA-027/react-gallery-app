@@ -41,7 +41,7 @@ printUserData =   filteredData.map((elem ,idx) => {
 }
                     
 return (
-    <div className='bg-zinc-900 h-screen w-screen'>
+    <div className='bg-zinc-900 min-h-screen w-screen'>
        <SearchBar 
        setSearch={setSearch}
        search={search}
